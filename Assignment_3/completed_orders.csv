@@ -1,0 +1,8 @@
+OrderID,CustomerID,ProductID,Quantity,OrderDate,Status,OrderMonth,CustomerName,City,ProductName,Category,UnitPrice,Revenue
+1001,101,1,1,2026-01-05,Completed,2026-01,Ahmed,Cairo,Laptop,Electronics,25000,25000
+1002,102,2,3,2026-01-08,Completed,2026-01,Sara,Giza,Mouse,Accessories,500,1500
+1004,103,4,1,2026-02-02,Completed,2026-02,Omar,Cairo,Monitor,Electronics,7000,7000
+1005,104,2,2,2026-02-10,Completed,2026-02,Mona,Alexandria,Mouse,Accessories,500,1000
+1006,102,5,1,2026-02-18,Completed,2026-02,Sara,Giza,Headphones,Accessories,1800,1800
+1007,105,3,1,2026-03-01,Completed,2026-03,Nour,Giza,Keyboard,Accessories,1200,1200
+1008,999,2,1,2026-03-05,Completed,2026-03,Unknown,Unknown,Mouse,Accessories,500,500
